@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 here i need to add2 files
+=======
+ thise file is new to me
+
+>>>>>>> second
